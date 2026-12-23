@@ -1,0 +1,11 @@
+{
+  "name": "money-game-multiplayer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Starter multiplayer game for financial education workshops",
+  "scripts": { "start": "node server.js", "dev": "node server.js" },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  }
+}
